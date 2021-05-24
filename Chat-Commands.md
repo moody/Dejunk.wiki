@@ -46,9 +46,9 @@ Toggles the destroy frame.
 
 ### Subcommands
 
-#### `start` (Classic only)
+#### `start`
 
-Starts the destroying process. This command is only available in **Classic**.
+Starts the destroying process.
 
 ```txt
 /dejunk destroy start
@@ -60,14 +60,6 @@ Destroys the next item.
 
 ```txt
 /dejunk destroy next
-```
-
-#### `all`
-
-Destroys all items at once.
-
-```txt
-/dejunk destroy all
 ```
 
 ---
